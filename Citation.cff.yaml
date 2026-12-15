@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use ChemPath in your work, please cite it using the metadata below."
+title: "ChemPath: Reaction Energy Profile Plotter"
+version: "8.0"
+date-released: 2026-12-15
+authors:
+  - family-names: "Gómez-Mudarra"
+    given-names: "Francisco A."
+repository-code: "https://github.com/frank25gm/chempath"
+url: "https://github.com/frank25gm/chempath"
+license: MIT
+abstract: "A lightweight, zero-dependency browser-based tool for plotting chemical reaction energy profiles with multi-panel layouts, independent label/value/barrier controls, and SVG, PNG, and JSON export."
