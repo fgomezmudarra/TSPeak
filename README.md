@@ -14,7 +14,7 @@ A lightweight, zero-dependency browser tool for plotting chemical reaction energ
 
 ## Usage
 
-1. Download or clone the repository from `https://github.com/frank25gm/chempath`.
+1. Download or clone the repository from `https://github.com/frank25gm/TSPeak`.
 2. Open `chempath.html` in any modern web browser.
 3. Configure your layout, axes, pathways, and stationary states in the control panel (or load an existing `.json` project file).
 4. Export your figure as `.svg` or `.png`, and save your session as `.json` to revisit or edit later.
