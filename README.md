@@ -1,4 +1,4 @@
-# ChemPath
+# TSPeak
 
 A lightweight, zero-dependency browser tool for plotting chemical reaction energy profiles with multi-panel layouts, independent label/value/barrier controls, and `SVG`, `PNG`, and `JSON` export.
 
