@@ -4,7 +4,7 @@ A lightweight, zero-dependency browser tool for plotting chemical reaction energ
 
 ## Features
 
-* **No external dependencies:** Single self-contained HTML file (`chempath.html`) built with pure HTML, CSS, JavaScript, and inline SVG.
+* **No external dependencies:** Single self-contained HTML file (`TSPeak.html`) built with pure HTML, CSS, JavaScript, and inline SVG.
 * **Multi-panel layouts:** Supports `1x1`, `1x2`, `2x1`, and `2x2` grids with individual panel tags and legend placement.
 * **Multiple pathways per panel:** Compare reaction pathways with customizable colors and line styles (`solid`, `dashed`, `dotted`).
 * **Granular label and value control:** Toggle visibility and customize colors for state labels, energy values, and step barriers at both the panel and individual stationary-state level, plus per-state `dx`/`dy` label offsets.
