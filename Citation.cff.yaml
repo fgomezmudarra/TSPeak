@@ -6,7 +6,7 @@ date-released: 2026-12-16
 authors:
   - family-names: "Gómez-Mudarra"
     given-names: "Francisco A."
-repository-code: "https://github.com/frank25gm/TSPeak"
+repository-code: "https://github.com/fgomezmudarra/TSPeak"
 url: "https://github.com/frank25gm/TSPeak"
 license: MIT
 abstract: "A lightweight, zero-dependency browser-based tool for plotting chemical reaction energy profiles with multi-panel layouts, independent label/value/barrier controls, and SVG, PNG, and JSON export."
